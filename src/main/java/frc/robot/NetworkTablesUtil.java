@@ -88,4 +88,8 @@ public class NetworkTablesUtil extends SubsystemBase {
       double kA) {
     config.apply(slot0Configs.withKP(kP).withKI(kI).withKD(kD).withKS(kS).withKV(kV).withKA(kA));
   }
+  public void refreshAllConfigs(TalonFXConfigurator config, Slot0Configs slot0Configs, double kP, double kI, double kD, double kS, double kV,
+      double kA) {
+    config.refresh(slot0Configs.withKP(kP).withKI(kI).withKD(kD).withKS(kS).withKV(kV).withKA(kA));
+  }
 }
